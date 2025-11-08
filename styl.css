@@ -1,0 +1,62 @@
+*{
+
+}
+nav{
+    flex-flow: row wrap;
+    width: 100vw;
+    align-items: center;
+}
+.dk{
+    flex: 5vw;
+    border: solid px black;
+}
+.df{
+    flex: 30vw;
+    border: solid px violet;
+    
+    color: black;
+    text-decoration: none;
+}
+
+a{
+    color: black;
+    text-decoration: none; 
+}
+
+.link{
+    margin-left: 8vw;
+}
+li{
+    margin-top: 3vh;
+
+}
+.fixo{
+    background: fixed;
+    background-attachment: fixed;
+    position: fixed;
+}
+.spac{
+    margin-top:3vh ;
+    border: px solid black;
+    border-radius: 20px;
+    width: auto;
+    display: inline-flex;
+    background-color: rgb(245, 247, 255);
+    overflow: auto;
+    height: 87vh;
+}
+
+.sp{
+    padding-left: 50vw;
+    
+}
+button{
+    background: none;
+    border: none;
+    color: white;
+}
+ button:hover{
+    background-color:blue;
+    width: 17vw;
+    border-radius: 20px;
+}
